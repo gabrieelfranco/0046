@@ -1,7 +1,7 @@
 // SÓ PRECISA MEXER AQUI.
 const CARTAO = {
   nome: "Victória",
-  autor: "code by Gabriel Rodrigues Franco", // rodapé da capa e última linha dos créditos ("" = não aparece)
+  autor: "code by Gabriel Franco", // marca d'água no rodapé de todas as telas ("" = não aparece)
   hora: "00h46",    // hora em que ela nasceu: o relógio da abertura conta até aqui
   lema: "Provehito in Altum", // disfarçado de marca de filme, impresso miudinho na faixa branca do envelope (vazio = não aparece)
   idade: ["31", "25"],             // "feliz 25 anos" embaixo do nome: o primeiro é riscado, o segundo vai por cima ([] = não aparece)
